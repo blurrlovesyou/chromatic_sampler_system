@@ -8,7 +8,7 @@ The application was developed in colaboration with a friend of mine, using field
 
 A cover of *Avril 14th* by Aphex Twin, composed using field recordings within Chromatic Sampler.
 
-[Listen to Avril 14th](demos/avril14th.wav)
+[Listen to Avril 14th](demos/fullavril.wav)
 
 ## Modules
 
