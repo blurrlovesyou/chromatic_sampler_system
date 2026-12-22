@@ -2,7 +2,7 @@
 
 Chromatic Sampler is a Python application for musical composition using field recordings. It extracts tonal snippets from hours of raw field recordings using pitch detection, stores them in a local database, and maps them to a DAW style piano roll with cent, volume, and duration controls. Resulting in an ever evolving instrument.
 
-The application was developed in colaboration with a friend of mine, using field recordings collected across Europe during an Interrail trip.
+The application was developed in colaboration with a friend of mine, using field recordings collected across Europe during an Interrail trip. For a video demonstration, watch it on https://youtu.be/IpCuczABDrM.
 
 ### Audio Demonstration
 
