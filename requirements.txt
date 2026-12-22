@@ -1,0 +1,6 @@
+customtkinter
+librosa
+soundfile
+matplotlib
+numpy
+swift_f0
